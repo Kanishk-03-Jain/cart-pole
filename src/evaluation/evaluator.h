@@ -74,7 +74,7 @@ public:
         report.minReturn    = returns[0];
         report.maxReturn    = returns[numEpisodes - 1];
         report.stdReturn    = 0;
-        
+
         for (auto x : returns)
             report.stdReturn += (x - report.meanReturn) * (x - report.meanReturn);
         report.stdReturn   = std::sqrt(report.stdReturn / (numEpisodes - 1));

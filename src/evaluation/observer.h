@@ -5,7 +5,7 @@
 class EpisodeObserver {
 public:
     virtual ~EpisodeObserver() = default;
-    virtual void onEpisodeStart(int) {};
-    virtual void onStep(const State &, int, int, const std::string &) {};
-    virtual void onEpisodeEnd(int, int) {};
+    virtual void onEpisodeStart(int episode) {};
+    virtual void onStep(const State &state, int episode, int step, const std::string &name) {};
+    virtual void onEpisodeEnd(int episode, int reward) {};
 };
